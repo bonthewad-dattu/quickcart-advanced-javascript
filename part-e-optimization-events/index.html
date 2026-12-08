@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickCart Performance and Events</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>QuickCart Search</h1>
+
+      <label for="searchInput">Search products</label>
+      <input id="searchInput" type="search" placeholder="Type to search..." />
+      <p id="searchStatus" aria-live="polite">Search is waiting.</p>
+
+      <section>
+        <h2>Products</h2>
+        <div id="bubblingList">
+          <article class="product">Laptop <button type="button" class="remove-button">Remove</button></article>
+          <article class="product">Mouse <button type="button" class="remove-button">Remove</button></article>
+          <article class="product">Keyboard <button type="button" class="remove-button">Remove</button></article>
+        </div>
+        <p id="eventStatus">Click a Remove button to see delegation in action.</p>
+      </section>
+
+      <section>
+        <h2>Discount Calculator</h2>
+        <button id="discountButton" type="button">Calculate Laptop Discount</button>
+        <p id="discountStatus"></p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
+
